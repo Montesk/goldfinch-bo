@@ -1,3 +1,22 @@
+# Goldfinch Backoffice
+
+A back-office (admin panel) web application for running a small online store,
+built with Scala and Play Framework.
+
+### Features
+
+* **Products** - create, view, edit and delete products, upload product images,
+  browse the catalogue as a table or as an album, with pagination
+* **Warehouse** - create, edit and delete deliveries
+* **Orders** - orders list
+* **Settings** - interface language, color theme, starting page and per-page
+  defaults for the products module, all editable from the UI
+
+### Tech stack
+
+Scala 2.13, Play Framework 2.8, Slick with PostgreSQL (schema managed by Play
+evolutions), Twirl templates, Bootstrap 4, RequireJS.
+
 ### Requirements
 
 * Java 11
@@ -55,10 +74,3 @@ Third-party components keep their own licenses: the sbt launcher bundled in `sbt
 comes from the [sbt project](https://github.com/sbt/launcher) and is licensed under
 the Apache License 2.0 (see [`sbt-dist/LICENSE`](sbt-dist/LICENSE) and
 [`sbt-dist/NOTICE`](sbt-dist/NOTICE)).
-
-### History note
-
-This history was rewritten for the public release to remove personal and third-party
-images; the product stub images were replaced with generated placeholders. Each commit
-keeps its original author and date, and an `Original-commit:` trailer records its hash
-in the original repository.
